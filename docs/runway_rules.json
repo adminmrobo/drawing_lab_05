@@ -1,0 +1,108 @@
+{
+ "title": "런웨이 — AI에게 건네는 드로잉 규칙 · 구조 먼저 그리기 연구실 05 · 콘티 편",
+ "version": "1.0",
+ "source": "https://adminmrobo.github.io/drawing_lab_05/runway.html",
+ "baseline": [
+  {
+   "ko": "모든 인물은 20대 성인이다. 성인 비율(약 7두신)로 그린다.",
+   "en": "All characters are adult women in their twenties, adult proportions of about 7 heads tall."
+  },
+  {
+   "ko": "노출·속옷·몸에 비치는 옷, 특정 신체 부위 강조를 그리지 않는다.",
+   "en": "No nudity, no underwear, no see-through clothing, no emphasis on specific body parts."
+  },
+  {
+   "ko": "학교 교복과 학교 옷 이름을 쓰지 않는다. 치마는 무릎 길이 이상.",
+   "en": "No school uniforms or school clothing; skirts at knee length or longer."
+  },
+  {
+   "ko": "실존 인물·유명 캐릭터를 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.",
+   "en": "Not resembling any real person or famous character; no text, numbers or logos in the image."
+  }
+ ],
+ "cards": {
+  "haru": {
+   "model": "하루",
+   "role": "형태",
+   "fixed": {
+    "ko": "분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈",
+    "en": "Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes"
+   },
+   "rules": [
+    {
+     "ko": "컷마다 카메라 거리 하나를 정한다.",
+     "en": "One camera distance per cut.",
+     "en_reinforced": "Cut 1 = full shot from a low angle, camera at her knee height, her whole body in frame."
+    },
+    {
+     "ko": "낮게 보면 당당하고, 높게 보면 작아 보인다.",
+     "en": "Low camera looks strong, high camera looks small.",
+     "en_reinforced": "Low angle makes the walker look confident: horizon line at her knees, slight upward view."
+    },
+    {
+     "ko": "인물이 향하는 쪽에 여백을 둔다.",
+     "en": "Leave space in front of the character.",
+     "en_reinforced": "Leave empty space on the side she is moving or looking toward (lead room)."
+    }
+   ],
+   "final": "s2 (후보)",
+   "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a film camera on a dolly track beside the runway), soft daylight, a few audience silhouettes far in the background. Framing: framing set by the camera rule below.\nCharacter: Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.\nOutfit: lavender jacket and white trousers.\nPose: cut 1: walking from screen left to screen right.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Cut 1 = full shot from a low angle, camera at her knee height, her whole body in frame.\n2. Low angle makes the walker look confident: horizon line at her knees, slight upward view.\n3. Leave empty space on the side she is moving or looking toward (lead room).\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
+  },
+  "sia": {
+   "model": "시아",
+   "role": "표현",
+   "fixed": {
+    "ko": "긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이",
+    "en": "Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings"
+   },
+   "rules": [
+    {
+     "ko": "진행 방향은 컷끼리 이어진다(왼쪽 → 오른쪽).",
+     "en": "Keep the screen direction across cuts.",
+     "en_reinforced": "Screen direction: the walk always goes from screen left to screen right across all cuts."
+    },
+    {
+     "ko": "포즈는 몸 한가운데를 흐르는 선 하나로.",
+     "en": "One line of action through the body.",
+     "en_reinforced": "One clear curved line of action from head to the supporting foot; the coat follows that curve."
+    },
+    {
+     "ko": "동작은 가장 큰 순간을 고른다.",
+     "en": "Pick the biggest moment of the movement.",
+     "en_reinforced": "Show the peak of the turn: coat hem at its widest swing."
+    }
+   ],
+   "final": "s2 (후보)",
+   "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a film camera on a dolly track beside the runway), soft daylight, a few audience silhouettes far in the background. Framing: framing set by the camera rule below.\nCharacter: Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings.\nOutfit: black long coat and boots.\nPose: cut 2: medium shot at eye level, turning at the end of the runway, coat swinging.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Screen direction: the walk always goes from screen left to screen right across all cuts.\n2. One clear curved line of action from head to the supporting foot; the coat follows that curve.\n3. Show the peak of the turn: coat hem at its widest swing.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
+  },
+  "moa": {
+   "model": "모아",
+   "role": "마감",
+   "fixed": {
+    "ko": "긴 회갈색 머리, 흰 프릴 머리띠, 왼쪽 귀 위(화면 오른쪽) 흰 리본 1개, 호박색 눈",
+    "en": "Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes"
+   },
+   "rules": [
+    {
+     "ko": "한 컷 = 문장 한 묶음(누가·어디·카메라·동작·표정·빛).",
+     "en": "One cut = one bundle of sentences.",
+     "en_reinforced": "Each cut is described in six items: who, where, camera, action, expression, light."
+    },
+    {
+     "ko": "컷끼리 의상·빛·배경을 바꾸지 않는다.",
+     "en": "Costume, light and background stay the same across cuts.",
+     "en_reinforced": "Across cuts keep the same costume, the same warm stage light from the upper left, the same runway background."
+    },
+    {
+     "ko": "배경 소품은 두세 개만.",
+     "en": "Only two or three background props.",
+     "en_reinforced": "Background: a white runway, stage lights, one row of audience silhouettes — nothing else."
+    }
+   ],
+   "final": "s2 (후보)",
+   "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a film camera on a dolly track beside the runway), soft daylight, a few audience silhouettes far in the background. Framing: framing set by the camera rule below.\nCharacter: Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.\nOutfit: cream cardigan and long skirt.\nPose: cut 3: close-up of face and shoulders, smiling toward screen right.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Each cut is described in six items: who, where, camera, action, expression, light.\n2. Across cuts keep the same costume, the same warm stage light from the upper left, the same runway background.\n3. Background: a white runway, stage lights, one row of audience silhouettes — nothing else.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
+  }
+ },
+ "judging": {},
+ "note": "규칙 속 숫자는 예시값입니다."
+}

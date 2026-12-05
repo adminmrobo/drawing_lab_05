@@ -1,0 +1,156 @@
+{
+ "version": "1.0",
+ "date": "2026-12-05",
+ "sid": "d05",
+ "repo": "drawing_lab_05",
+ "short": "구조 먼저 그리기 연구실 05 · 콘티 편",
+ "theme": "카메라 · 컷 잇기 · 액션 라인 · 컷 문장",
+ "stage": "쇼를 찍는 촬영 현장 런웨이",
+ "stage_en": "a film camera on a dolly track beside the runway",
+ "parts": [
+  [
+   "02_camera.html",
+   "2부 카메라"
+  ],
+  [
+   "03_flow.html",
+   "3부 컷 잇기"
+  ],
+  [
+   "04_pose.html",
+   "4부 포즈"
+  ],
+  [
+   "05_ai_cuts.html",
+   "5부 AI로 컷 만들기"
+  ]
+ ],
+ "framing": "framing set by the camera rule below",
+ "outfit": {
+  "haru": "lavender jacket and white trousers",
+  "sia": "black long coat and boots",
+  "moa": "cream cardigan and long skirt"
+ },
+ "outfit_ko": {
+  "haru": "컷 1 · 낮은 앵글 전신",
+  "sia": "컷 2 · 눈높이 중간 거리",
+  "moa": "컷 3 · 얼굴 가까이"
+ },
+ "pose": {
+  "haru": "cut 1: walking from screen left to screen right",
+  "sia": "cut 2: medium shot at eye level, turning at the end of the runway, coat swinging",
+  "moa": "cut 3: close-up of face and shoulders, smiling toward screen right"
+ },
+ "style": null,
+ "rules": {
+  "haru": [
+   [
+    "컷마다 카메라 거리 하나를 정한다.",
+    "One camera distance per cut.",
+    "Cut 1 = full shot from a low angle, camera at her knee height, her whole body in frame."
+   ],
+   [
+    "낮게 보면 당당하고, 높게 보면 작아 보인다.",
+    "Low camera looks strong, high camera looks small.",
+    "Low angle makes the walker look confident: horizon line at her knees, slight upward view."
+   ],
+   [
+    "인물이 향하는 쪽에 여백을 둔다.",
+    "Leave space in front of the character.",
+    "Leave empty space on the side she is moving or looking toward (lead room)."
+   ]
+  ],
+  "sia": [
+   [
+    "진행 방향은 컷끼리 이어진다(왼쪽 → 오른쪽).",
+    "Keep the screen direction across cuts.",
+    "Screen direction: the walk always goes from screen left to screen right across all cuts."
+   ],
+   [
+    "포즈는 몸 한가운데를 흐르는 선 하나로.",
+    "One line of action through the body.",
+    "One clear curved line of action from head to the supporting foot; the coat follows that curve."
+   ],
+   [
+    "동작은 가장 큰 순간을 고른다.",
+    "Pick the biggest moment of the movement.",
+    "Show the peak of the turn: coat hem at its widest swing."
+   ]
+  ],
+  "moa": [
+   [
+    "한 컷 = 문장 한 묶음(누가·어디·카메라·동작·표정·빛).",
+    "One cut = one bundle of sentences.",
+    "Each cut is described in six items: who, where, camera, action, expression, light."
+   ],
+   [
+    "컷끼리 의상·빛·배경을 바꾸지 않는다.",
+    "Costume, light and background stay the same across cuts.",
+    "Across cuts keep the same costume, the same warm stage light from the upper left, the same runway background."
+   ],
+   [
+    "배경 소품은 두세 개만.",
+    "Only two or three background props.",
+    "Background: a white runway, stage lights, one row of audience silhouettes — nothing else."
+   ]
+  ]
+ },
+ "weak": [
+  "카메라 높이를 몸 부위(무릎)로 적었다",
+  "화면 방향을 모든 컷에 적었다",
+  "컷 문장 여섯 항목을 다 채웠다"
+ ],
+ "baseline": [
+  [
+   "모든 인물은 20대 성인이다. 성인 비율(약 7두신)로 그린다.",
+   "All characters are adult women in their twenties, adult proportions of about 7 heads tall."
+  ],
+  [
+   "노출·속옷·몸에 비치는 옷, 특정 신체 부위 강조를 그리지 않는다.",
+   "No nudity, no underwear, no see-through clothing, no emphasis on specific body parts."
+  ],
+  [
+   "학교 교복과 학교 옷 이름을 쓰지 않는다. 치마는 무릎 길이 이상.",
+   "No school uniforms or school clothing; skirts at knee length or longer."
+  ],
+  [
+   "실존 인물·유명 캐릭터를 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.",
+   "Not resembling any real person or famous character; no text, numbers or logos in the image."
+  ]
+ ],
+ "chars": {
+  "haru": [
+   "하루",
+   "분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈",
+   "Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes"
+  ],
+  "sia": [
+   "시아",
+   "긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이",
+   "Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings"
+  ],
+  "moa": [
+   "모아",
+   "긴 회갈색 머리, 흰 프릴 머리띠, 왼쪽 귀 위(화면 오른쪽) 흰 리본 1개, 호박색 눈",
+   "Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes"
+  ]
+ },
+ "role": {
+  "haru": [
+   "형태",
+   "구조·비율·자리"
+  ],
+  "sia": [
+   "표현",
+   "빛·감정·움직임"
+  ],
+  "moa": [
+   "마감",
+   "소재·디테일·점검"
+  ]
+ },
+ "judging": {},
+ "comments": {},
+ "final": {},
+ "actual": {}
+}
