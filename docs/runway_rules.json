@@ -1,6 +1,6 @@
 {
  "title": "런웨이 — AI에게 건네는 드로잉 규칙 · 구조 먼저 그리기 연구실 05 · 콘티 편",
- "version": "1.0",
+ "version": "1.1",
  "source": "https://adminmrobo.github.io/drawing_lab_05/runway.html",
  "baseline": [
   {
@@ -45,7 +45,7 @@
      "en_reinforced": "Leave empty space on the side she is moving or looking toward (lead room)."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a film camera on a dolly track beside the runway), soft daylight, a few audience silhouettes far in the background. Framing: framing set by the camera rule below.\nCharacter: Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.\nOutfit: lavender jacket and white trousers.\nPose: cut 1: walking from screen left to screen right.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Cut 1 = full shot from a low angle, camera at her knee height, her whole body in frame.\n2. Low angle makes the walker look confident: horizon line at her knees, slight upward view.\n3. Leave empty space on the side she is moving or looking toward (lead room).\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "sia": {
@@ -72,7 +72,7 @@
      "en_reinforced": "Show the peak of the turn: coat hem at its widest swing."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a film camera on a dolly track beside the runway), soft daylight, a few audience silhouettes far in the background. Framing: framing set by the camera rule below.\nCharacter: Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings.\nOutfit: black long coat and boots.\nPose: cut 2: medium shot at eye level, turning at the end of the runway, coat swinging.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Screen direction: the walk always goes from screen left to screen right across all cuts.\n2. One clear curved line of action from head to the supporting foot; the coat follows that curve.\n3. Show the peak of the turn: coat hem at its widest swing.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "moa": {
@@ -99,10 +99,69 @@
      "en_reinforced": "Background: a white runway, stage lights, one row of audience silhouettes — nothing else."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a film camera on a dolly track beside the runway), soft daylight, a few audience silhouettes far in the background. Framing: framing set by the camera rule below.\nCharacter: Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.\nOutfit: cream cardigan and long skirt.\nPose: cut 3: close-up of face and shoulders, smiling toward screen right.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Each cut is described in six items: who, where, camera, action, expression, light.\n2. Across cuts keep the same costume, the same warm stage light from the upper left, the same runway background.\n3. Background: a white runway, stage lights, one row of audience silhouettes — nothing else.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   }
  },
- "judging": {},
+ "judging": {
+  "s1": {
+   "haru": {
+    "rules": [
+     "~",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "~"
+   }
+  },
+  "s2": {
+   "haru": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "~",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "~"
+   }
+  }
+ },
  "note": "규칙 속 숫자는 예시값입니다."
 }

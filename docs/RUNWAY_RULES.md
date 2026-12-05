@@ -1,4 +1,4 @@
-# 런웨이 — AI에게 건네는 드로잉 규칙 v1.0
+# 런웨이 — AI에게 건네는 드로잉 규칙 v1.1
 
 > 구조 먼저 그리기 연구실 05 · 콘티 편 · 1관 마지막 장. 페이지: https://adminmrobo.github.io/drawing_lab_05/runway.html
 
@@ -27,7 +27,7 @@
    1세트: `Leave space in front of the character.`  
    2세트: `Leave empty space on the side she is moving or looking toward (lead room).`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -61,7 +61,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Pick the biggest moment of the movement.`  
    2세트: `Show the peak of the turn: coat hem at its widest swing.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -95,7 +95,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Only two or three background props.`  
    2세트: `Background: a white runway, stage lights, one row of audience silhouettes — nothing else.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
