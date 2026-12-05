@@ -1,0 +1,314 @@
+{
+ "en": {
+  "short": "Structure-First Drawing Lab 05 · Storyboard",
+  "theme": "camera · linking cuts · line of action · cut sentences",
+  "stage": "a runway being filmed",
+  "parts": [
+   "Part 2 Camera",
+   "Part 3 Linking cuts",
+   "Part 4 Pose",
+   "Part 5 Cuts with AI"
+  ],
+  "rules": {
+   "haru": [
+    "Set one camera distance per cut.",
+    "A low camera looks confident; a high camera makes the subject small.",
+    "Leave space on the side the character faces."
+   ],
+   "sia": [
+    "The screen direction carries across cuts (left → right).",
+    "One line flowing through the middle of the body.",
+    "Pick the biggest moment of the movement."
+   ],
+   "moa": [
+    "One cut = one bundle of sentences (who, where, camera, action, expression, light).",
+    "Don't change costume, light or background between cuts.",
+    "Only two or three background props."
+   ]
+  },
+  "weak": [
+   "wrote the camera height by a body part (knees)",
+   "wrote the screen direction for every cut",
+   "filled in all six items of the cut sentence"
+  ],
+  "outfit": {
+   "haru": "cut 1 · low-angle full shot",
+   "sia": "cut 2 · eye-level medium shot",
+   "moa": "cut 3 · close-up"
+  },
+  "comments": {
+   "x1": "Sia's and Moa's outfits differ from the request in each cut, so the 'same costume' rule wobbled.",
+   "x2": "Haru's low angle came alive in Set 2.",
+   "x3": "The screen direction (left → right) flows naturally across all three.",
+   "teacher": "The AI followed a height written as a body part — 'camera at knee height'. For the outfits, the reference picture won."
+  },
+  "actual": {
+   "s1_haru": "Full shot walking left to right. The camera is close to eye level",
+   "s1_sia": "At the turn the skirt flares widest. The outfit is an apron dress",
+   "s1_moa": "Close-up. An apron and plaid bow tie instead of the requested cardigan",
+   "s2_haru": "The camera dropped — a full shot looking up at her",
+   "s2_sia": "Almost the same as Set 1",
+   "s2_moa": "Almost the same close-up as Set 1"
+  }
+ },
+ "zh": {
+  "short": "先画结构的绘画实验室 05 · 分镜篇",
+  "theme": "镜头 · 镜头衔接 · 动作线 · 分镜句",
+  "stage": "正在拍摄的T台",
+  "parts": [
+   "第2部 镜头",
+   "第3部 镜头衔接",
+   "第4部 姿势",
+   "第5部 用AI做分镜"
+  ],
+  "rules": {
+   "haru": [
+    "每个镜头定一个镜头距离。",
+    "低机位显得自信，高机位显得渺小。",
+    "在人物朝向的一侧留白。"
+   ],
+   "sia": [
+    "画面方向在镜头之间连贯（左 → 右）。",
+    "姿势用一条贯穿身体中间的线。",
+    "选动作最大的瞬间。"
+   ],
+   "moa": [
+    "一个镜头 = 一组句子（谁、哪里、镜头、动作、表情、光）。",
+    "镜头之间不换服装、光和背景。",
+    "背景道具只放两三个。"
+   ]
+  },
+  "weak": [
+   "用身体部位（膝盖）写出机位高度",
+   "每个镜头都写出画面方向",
+   "把分镜句的六项全部填上"
+  ],
+  "outfit": {
+   "haru": "镜头1 · 低角度全身",
+   "sia": "镜头2 · 平视中景",
+   "moa": "镜头3 · 脸部近景"
+  },
+  "comments": {
+   "x1": "Sia和Moa的服装每个镜头都和要求不同，“服装固定”规则动摇了。",
+   "x2": "Haru的低角度在第2组出来了。",
+   "x3": "画面方向（左 → 右）在三张里自然衔接。",
+   "teacher": "AI遵守了用身体部位写的高度“膝盖高度的机位”。服装则是参考图赢了。"
+  },
+  "actual": {
+   "s1_haru": "从左往右走的全身。机位接近平视",
+   "s1_sia": "转身瞬间裙摆张得最大。服装是围裙连衣裙",
+   "s1_moa": "脸部近景。不是要求的开衫，而是围裙和格子领结",
+   "s2_haru": "机位降低，变成仰视的全身",
+   "s2_sia": "和第1组几乎一样",
+   "s2_moa": "和第1组几乎一样的近景"
+  }
+ },
+ "ja": {
+  "short": "構造から描く研究室 05 · コンテ編",
+  "theme": "カメラ · カットのつなぎ · アクションライン · カットの文",
+  "stage": "撮影中のランウェイ",
+  "parts": [
+   "第2部 カメラ",
+   "第3部 カットのつなぎ",
+   "第4部 ポーズ",
+   "第5部 AIでカットを作る"
+  ],
+  "rules": {
+   "haru": [
+    "カットごとにカメラの距離をひとつ決める。",
+    "低く見ると堂々と、高く見ると小さく見える。",
+    "人物が向かう側に余白を置く。"
+   ],
+   "sia": [
+    "進む方向はカット同士でつなぐ（左 → 右）。",
+    "ポーズは体の真ん中を流れる線一本で。",
+    "動きのいちばん大きな瞬間を選ぶ。"
+   ],
+   "moa": [
+    "1カット = 文ひとまとまり（誰・どこ・カメラ・動作・表情・光）。",
+    "カット同士で衣装・光・背景を変えない。",
+    "背景の小物は2〜3個だけ。"
+   ]
+  },
+  "weak": [
+   "カメラの高さを体の部位（ひざ）で書いた",
+   "画面の方向をすべてのカットに書いた",
+   "カットの文の6項目をすべて埋めた"
+  ],
+  "outfit": {
+   "haru": "カット1 · ローアングルの全身",
+   "sia": "カット2 · 目線の高さのミドル",
+   "moa": "カット3 · 顔のアップ"
+  },
+  "comments": {
+   "x1": "シアとモアの衣装がカットごとに頼んだものと違い、「衣装固定」ルールが揺らぎました。",
+   "x2": "ハルのローアングルが第2セットで生きました。",
+   "x3": "画面の方向（左 → 右）は3枚とも自然につながります。",
+   "teacher": "「ひざの高さのカメラ」のように体の部位で書いた高さにAIは従いました。衣装は参考画像が勝ちました。"
+  },
+  "actual": {
+   "s1_haru": "左から右へ歩く全身。カメラは目線の高さに近い",
+   "s1_sia": "振り返る瞬間にすそがいちばん広がった。衣装はエプロンワンピース",
+   "s1_moa": "顔のアップ。頼んだカーディガンではなくエプロンとチェックの蝶ネクタイ",
+   "s2_haru": "カメラが下がり、見上げる全身になった",
+   "s2_sia": "第1セットとほぼ同じ",
+   "s2_moa": "第1セットとほぼ同じ顔のアップ"
+  }
+ },
+ "ru": {
+  "short": "Сначала структура: Лаборатория рисования 05 · Раскадровка",
+  "theme": "камера · стыковка кадров · линия действия · фразы кадра",
+  "stage": "подиум, который снимают",
+  "parts": [
+   "Часть 2 Камера",
+   "Часть 3 Стыковка кадров",
+   "Часть 4 Поза",
+   "Часть 5 Кадры с ИИ"
+  ],
+  "rules": {
+   "haru": [
+    "В каждом кадре — одна дистанция камеры.",
+    "Низкая камера — уверенно, высокая — мелко.",
+    "Оставить место с той стороны, куда смотрит персонаж."
+   ],
+   "sia": [
+    "Направление на экране сохраняется между кадрами (слева → направо).",
+    "Поза — одна линия через середину тела.",
+    "Выбрать самый большой момент движения."
+   ],
+   "moa": [
+    "Один кадр = одна связка фраз (кто, где, камера, действие, выражение, свет).",
+    "Между кадрами не менять костюм, свет и фон.",
+    "Только два-три предмета на фоне."
+   ]
+  },
+  "weak": [
+   "высоту камеры записали частью тела (колени)",
+   "направление на экране записали для каждого кадра",
+   "заполнили все шесть пунктов фразы кадра"
+  ],
+  "outfit": {
+   "haru": "кадр 1 · общий план с нижней точки",
+   "sia": "кадр 2 · средний план на уровне глаз",
+   "moa": "кадр 3 · крупный план лица"
+  },
+  "comments": {
+   "x1": "Наряды Сии и Моа в каждом кадре отличались от заказа, и правило «тот же костюм» пошатнулось.",
+   "x2": "Нижняя точка у Хару ожила в наборе 2.",
+   "x3": "Направление (слева → направо) естественно проходит через все три кадра.",
+   "teacher": "ИИ выполнил высоту, записанную частью тела — «камера на уровне колен». С нарядами победил референс."
+  },
+  "actual": {
+   "s1_haru": "Общий план, идёт слева направо. Камера почти на уровне глаз",
+   "s1_sia": "В момент разворота подол раскрылся шире всего. Наряд — платье с фартуком",
+   "s1_moa": "Крупный план. Вместо заказанного кардигана — фартук и клетчатая бабочка",
+   "s2_haru": "Камера опустилась — общий план снизу вверх",
+   "s2_sia": "Почти как набор 1",
+   "s2_moa": "Почти тот же крупный план, что в наборе 1"
+  }
+ },
+ "uz": {
+  "short": "Avval tuzilmani chizing · Laboratoriya 05 · Kontite",
+  "theme": "kamera · kadrlarni ulash · harakat chizig‘i · kadr jumlasi",
+  "stage": "suratga olinayotgan podium",
+  "parts": [
+   "2-qism Kamera",
+   "3-qism Kadrlarni ulash",
+   "4-qism Poza",
+   "5-qism AI bilan kadr yaratish"
+  ],
+  "rules": {
+   "haru": [
+    "Har bir kadrda bitta kamera masofasini belgilang.",
+    "Pastdan qaralsa salobatli, yuqoridan qaralsa kichik ko‘rinadi.",
+    "Qahramon qaragan tomonda bo‘sh joy qoldiring."
+   ],
+   "sia": [
+    "Ekrandagi yo‘nalish kadrlar orasida saqlanadi (chapdan → o‘ngga).",
+    "Poza tananing o‘rtasidan o‘tuvchi bitta chiziq bilan.",
+    "Harakatning eng katta lahzasini tanlang."
+   ],
+   "moa": [
+    "Bitta kadr = bitta jumlalar to‘plami (kim, qayerda, kamera, harakat, ifoda, yorug‘lik).",
+    "Kadrlar orasida kiyim, yorug‘lik va fonni o‘zgartirmang.",
+    "Fonda ikki-uchta buyum xolos."
+   ]
+  },
+  "weak": [
+   "kamera balandligini tana qismi (tizza) bilan yozdik",
+   "ekran yo‘nalishini har bir kadrga yozdik",
+   "kadr jumlasining olti bandini to‘ldirdik"
+  ],
+  "outfit": {
+   "haru": "1-kadr · pastki burchakdan to‘liq bo‘y",
+   "sia": "2-kadr · ko‘z darajasida o‘rta plan",
+   "moa": "3-kadr · yuz yaqin plani"
+  },
+  "comments": {
+   "x1": "Sia va Moaning kiyimi har kadrda so‘ralganidan farq qildi, «kiyim bir xil» qoidasi chayqaldi.",
+   "x2": "Haruning past burchagi 2-to‘plamda jonlandi.",
+   "x3": "Yo‘nalish (chapdan → o‘ngga) uchala kadrda tabiiy davom etadi.",
+   "teacher": "AI «tizza balandligidagi kamera» kabi tana qismi bilan yozilgan balandlikka amal qildi. Kiyimda esa namunaviy rasm g‘olib keldi."
+  },
+  "actual": {
+   "s1_haru": "Chapdan o‘ngga yurayotgan to‘liq bo‘y. Kamera ko‘z darajasiga yaqin",
+   "s1_sia": "Burilish lahzasida etak eng keng yoyildi. Kiyim fartukli ko‘ylak",
+   "s1_moa": "Yaqin plan. So‘ralgan kardigan o‘rniga fartuk va katakli bo‘yinbog‘",
+   "s2_haru": "Kamera pastladi — pastdan qaralgan to‘liq bo‘y",
+   "s2_sia": "1-to‘plam bilan deyarli bir xil",
+   "s2_moa": "1-to‘plam bilan deyarli bir xil yaqin plan"
+  }
+ },
+ "vi": {
+  "short": "Vẽ cấu trúc trước · Phòng thí nghiệm 05 · Phân cảnh",
+  "theme": "máy quay · nối cảnh · đường hành động · câu phân cảnh",
+  "stage": "sàn diễn đang được quay",
+  "parts": [
+   "Phần 2 Máy quay",
+   "Phần 3 Nối cảnh",
+   "Phần 4 Tư thế",
+   "Phần 5 Tạo cảnh bằng AI"
+  ],
+  "rules": {
+   "haru": [
+    "Mỗi cảnh định một khoảng cách máy quay.",
+    "Máy quay thấp trông đĩnh đạc, máy quay cao trông nhỏ bé.",
+    "Chừa khoảng trống phía nhân vật hướng tới."
+   ],
+   "sia": [
+    "Hướng trên màn hình nối liền giữa các cảnh (trái → phải).",
+    "Tư thế là một đường chạy qua giữa thân.",
+    "Chọn khoảnh khắc lớn nhất của động tác."
+   ],
+   "moa": [
+    "Một cảnh = một cụm câu (ai, ở đâu, máy quay, động tác, biểu cảm, ánh sáng).",
+    "Giữa các cảnh không đổi trang phục, ánh sáng, nền.",
+    "Đạo cụ nền chỉ hai ba món."
+   ]
+  },
+  "weak": [
+   "ghi độ cao máy quay bằng bộ phận cơ thể (đầu gối)",
+   "ghi hướng màn hình cho mọi cảnh",
+   "điền đủ sáu mục của câu phân cảnh"
+  ],
+  "outfit": {
+   "haru": "cảnh 1 · toàn thân góc thấp",
+   "sia": "cảnh 2 · trung cảnh ngang tầm mắt",
+   "moa": "cảnh 3 · cận mặt"
+  },
+  "comments": {
+   "x1": "Trang phục của Sia và Moa mỗi cảnh một khác so với yêu cầu, nên quy tắc “giữ trang phục” bị lung lay.",
+   "x2": "Góc thấp của Haru đã sống động ở bộ 2.",
+   "x3": "Hướng màn hình (trái → phải) nối tự nhiên qua cả ba cảnh.",
+   "teacher": "AI làm theo độ cao ghi bằng bộ phận cơ thể — “máy quay ngang đầu gối”. Còn trang phục thì ảnh tham chiếu thắng."
+  },
+  "actual": {
+   "s1_haru": "Toàn thân đi từ trái sang phải. Máy quay gần ngang tầm mắt",
+   "s1_sia": "Lúc xoay người, vạt váy xòe rộng nhất. Trang phục là váy tạp dề",
+   "s1_moa": "Cận mặt. Tạp dề và nơ caro thay cho cardigan được yêu cầu",
+   "s2_haru": "Máy quay hạ thấp — thành toàn thân nhìn ngước lên",
+   "s2_sia": "Gần như bộ 1",
+   "s2_moa": "Cận mặt gần như bộ 1"
+  }
+ }
+}
