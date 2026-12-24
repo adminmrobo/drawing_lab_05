@@ -85,3 +85,4 @@ dict(id="talk",key="st05_talk",img="done_c18",name="마주 선 두 사람 — �
 ITEMS[2]["g"]=[x for x in c3 if "Q360,400" not in str(x[1])]   # 치마 선
 ITEMS[4]["g"]=[x for x in c5 if x[0]!="line" or x[2]!="ln"]     # 자리 표시 세로선
 ITEMS[5]["g"]=[x for x in c6 if not (x[0]=="path" and x[2]=="out")]  # 가운데 기둥
+for _i in (2,3): ITEMS[_i]["fr"]="Framing: full body, head to toe inside the frame, wide shot."
