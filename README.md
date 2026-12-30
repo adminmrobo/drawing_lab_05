@@ -57,6 +57,8 @@
 - `docs/image_requests_book/` — 8부 콘티 북 22장(표지 1 · 시트 7 · 완성 컷 8 · 비교 1 · B 2 · 연습 3)
 - 한꺼번에: `docs/구조먼저그리기연구실_05_콘티편_그림요청.zip`
 
+- 인형으로 직접 돌려 보기: 2·3·4·5부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+
 ## 빌드와 점검
 ```
 python3 build/build.py && python3 build/check_numbers.py && python3 build/make_og.py

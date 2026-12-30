@@ -644,4 +644,5 @@ if __name__ == "__main__":
     build_template()
     P8["extra"] = book_example
     build_part(P8)
+    import add_dolls; add_dolls.run()  # 인형으로 직접 돌려 보기
     print("built", len(PARTS) + 4, "pages")
