@@ -52,7 +52,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A shot from a low camera. The figure with crossed arms looks big and confident.",
+    "Raise \"Up/down\" to 30 degrees and compare the same figure seen from above."
+   ],
+   "zh": [
+    "低机位仰视的镜头。抱臂的人物显得高大而自信。",
+    "把“上下”调到 30 度，与俯视同一人物的镜头比较。"
+   ],
+   "ja": [
+    "低いカメラで見上げたカットです。腕を組んだ人物が大きく堂々と見えます。",
+    "「上下」を30度に上げ、同じ人物を見下ろしたカットと比べてください。"
+   ],
+   "uz": [
+    "Past kameradan olingan kadr. Qoʻl qovushtirgan personaj ulkan va dadil koʻrinadi.",
+    "«Yuqori/past»ni 30 darajaga koʻtarib, xuddi shu personajning tepadan koʻrinishi bilan solishtiring."
+   ],
+   "ru": [
+    "Кадр снизу. Персонаж со скрещёнными руками кажется большим и уверенным.",
+    "Поднимите «Вверх/вниз» до 30 градусов и сравните с видом того же персонажа сверху."
+   ],
+   "vi": [
+    "Cảnh quay từ máy đặt thấp. Nhân vật khoanh tay trông to lớn và tự tin.",
+    "Nâng \"Lên/xuống\" lên 30 độ và so với cảnh nhìn cùng nhân vật từ trên xuống."
+   ]
+  }
  },
  "03_flow.html": {
   "see": "달려 나가는 윤곽입니다. 몸 전체가 가는 쪽을 가리킵니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The outline of a running figure. The whole body points where it is going.",
+    "Set \"Side turn\" to -150 degrees and the figure runs the other way. That is the confusion caused when direction flips between cuts."
+   ],
+   "zh": [
+    "奔跑的轮廓。整个身体指向前进的方向。",
+    "把“水平旋转”设为 -150 度，就会朝相反方向跑。这就是切换镜头时方向颠倒造成的混乱。"
+   ],
+   "ja": [
+    "走り出す輪郭です。体全体が進む方向を指しています。",
+    "「横回転」を-150度に変えると反対側へ走ります。カットが変わって向きが逆になるときの混乱です。"
+   ],
+   "uz": [
+    "Yugurayotgan kontur. Butun tana ketayotgan tomonni koʻrsatadi.",
+    "«Yonga aylanish»ni -150 darajaga qoʻysangiz, teskari tomonga yuguradi. Kadr almashganda yoʻnalish oʻzgarishidan chiqadigan chalkashlik shu."
+   ],
+   "ru": [
+    "Контур бегущего. Всё тело указывает, куда он движется.",
+    "Поставьте «Поворот вбок» на -150 градусов — бег пойдёт в другую сторону. Так путается зритель, когда направление меняется между кадрами."
+   ],
+   "vi": [
+    "Đường viền người đang chạy. Cả cơ thể chỉ về hướng đi tới.",
+    "Đặt \"Xoay ngang\" ở -150 độ thì nhân vật chạy ngược lại. Đó là sự rối mắt khi hướng bị đảo giữa hai cảnh."
+   ]
+  }
  },
  "04_pose.html": {
   "see": "무거운 망치를 든 윤곽입니다. 검게 칠해도 무엇을 하는지 읽힙니다.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The outline of a figure with a heavy hammer. Even in solid black you can read the action.",
+    "Change the pose to \"Standing at ease\" and see how much less the outline tells you."
+   ],
+   "zh": [
+    "手持沉重锤子的轮廓。涂黑后仍能看出在做什么。",
+    "把姿势换成“放松站立”，看仅凭轮廓能读出的信息减少多少。"
+   ],
+   "ja": [
+    "重いハンマーを持った輪郭です。黒く塗っても何をしているか読み取れます。",
+    "ポーズを「楽に立つ」に変えて、輪郭だけで読み取れる情報がどれだけ減るか見てください。"
+   ],
+   "uz": [
+    "Ogʻir bolgʻa koʻtargan kontur. Qoraga boʻyalsa ham nima qilayotgani bilinadi.",
+    "Pozani «Erkin turish»ga oʻzgartirib, konturdan bilinadigan maʼlumot qanchalik kamayishini koʻring."
+   ],
+   "ru": [
+    "Контур с тяжёлым молотом. Даже в сплошном чёрном понятно, что происходит.",
+    "Смените позу на «Свободная стойка» и посмотрите, насколько меньше расскажет контур."
+   ],
+   "vi": [
+    "Đường viền người cầm búa nặng. Tô đen kín vẫn đọc được đang làm gì.",
+    "Đổi tư thế sang \"Đứng thoải mái\" và xem thông tin đọc được từ đường viền giảm đi bao nhiêu."
+   ]
+  }
  },
  "05_ai_cuts.html": {
   "see": "컷 하나를 정해 자세와 카메라를 고정하고, 인물만 바꾼 일곱 장입니다.",
@@ -217,6 +295,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "One cut with the pose and camera fixed, and only the character changed: seven images.",
+    "Save the doll image and attach it to an image AI as a base. You can copy the text below it too."
+   ],
+   "zh": [
+    "选定一个镜头，固定姿势和机位，只换人物的七张图。",
+    "保存人偶图，作为底稿附给图像 AI。下面的文字也可以一起复制。"
+   ],
+   "ja": [
+    "カットを一つ決めてポーズとカメラを固定し、人物だけを変えた七枚です。",
+    "人形の絵を保存し、画像AIに下絵として付けてみてください。下の文も一緒にコピーできます。"
+   ],
+   "uz": [
+    "Bitta kadr: poza va kamera oʻzgarmagan, faqat personaj almashgan yettita rasm.",
+    "Qoʻgʻirchoq rasmini saqlab, rasm AIga asos qilib biriktiring. Pastdagi matndan ham nusxa olsa boʻladi."
+   ],
+   "ru": [
+    "Один кадр: поза и камера закреплены, меняется только персонаж, семь картинок.",
+    "Сохраните картинку куклы и приложите её к ИИ как основу. Текст ниже тоже можно скопировать."
+   ],
+   "vi": [
+    "Một cảnh với tư thế và máy quay cố định, chỉ đổi nhân vật: bảy hình.",
+    "Lưu ảnh búp bê và đính kèm cho AI vẽ tranh làm hình nền. Có thể sao chép cả câu bên dưới."
+   ]
+  }
  }
 }
