@@ -411,7 +411,7 @@ var CHECK6=['① Hikoya (kadrning maqsadi)','② Kamera (shot·ko‘z balandligi
 var FAIL6=[0,2,1,1,3,4,1,2];var FAILWHY6=['Bir nechta kadrning maqsadi bir xil, shuning uchun tasvir ham bir xil.','Kamera xayoliy chiziqdan o\'tib, yo\'nalish teskari bo\'ldi.','Uzoqdagi odamning o‘lchamini masofaga mos ravishda kichraytirilmagan.','Ko‘z balandligi chizig‘i har bir odamda boshqa joydan o‘tadi, shuning uchun bir kishi havoda suzib yurgandek ko‘rinadi.','Tana o‘qi tik, shuning uchun og‘irlik sezilmaydi.','qat’iy qiymat kadrdan kadrga farq qilgani uchun boshqa odamdek ko‘rinadi.','Qaralayotgan tomonda bo‘sh joy yo‘q, shuning uchun nigoh to‘silgan.','Har bir kadrda yorug\'lik yo\'nalishi o\'zgardi.'];
 P.p6_check=function(h){var c=ctl(h),sel=c.querySelector('select');h.innerHTML='';var list=document.createElement('div');list.style.cssText='display:flex;flex-direction:column;gap:6px';h.appendChild(list);var done=0;
   function build(){list.innerHTML='';done=0;CHECK6.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.className='btn';b.style.textAlign='left';b.textContent=t;b.addEventListener('click',function(){press(i,b);});list.appendChild(b);});out(h).innerHTML='Tekshiruv ro‘yxatini <b>yuqoridan boshlab</b> bosib ko‘ring.';}
-  function press(i,b){var f=+sel.value,at=FAIL6[f];if(i!==done){out(h).innerHTML='Ketma-ketlikda! Avval <b>'+CHECK6[done]+'</b>ga qarang. Bu hikoyadagi qat’iy qiymatlar tartibi.';return;}
+  function press(i,b){var f=+sel.value,at=FAIL6[f];if(done>=99)return;if(i!==done){out(h).innerHTML='Ketma-ketlikda! Avval <b>'+CHECK6[done]+'</b>ga qarang. Bu hikoyadagi qat’iy qiymatlar tartibi.';return;}
     if(i<at){b.style.borderColor=C.green;b.style.background='#ecf7ef';b.textContent=CHECK6[i]+' — O‘tdi';done++;out(h).innerHTML=CHECK6[i]+' O‘tdi. Keyingi bandga o‘ting.';}
     else{b.style.borderColor=C.red;b.style.background='#fdeceb';b.textContent=CHECK6[i]+' — Bu yerda to‘xtaydi';done=99;out(h).innerHTML='<b>'+CHECK6[i]+'</b>da birinchi marta uchradi: '+FAILWHY6[f]+' Quyidagi muvaffaqiyatsizlik kartasi f'+(f+1)+'da tuzatiladigan bo‘lakni ko‘ring.';}}
   sel.addEventListener('change',build);build();};
@@ -508,9 +508,9 @@ P.p8_split=function(h){var W=560,H=380;
 function textPrompt(story,n,two,cast){var per=n/4;var rng=BOOK.beats.map(function(b,i){return b+' '+(i*per+1)+'~'+((i+1)*per)+'kadr';}).join(', ');
   var t='Sen animatsion storyboard muallifisan. Quyidagi hikoya bo‘yicha '+n+'Kadr storyboard jadvalini yarating.\\n\\nHikoya (bir gap): '+story+'\n\n';
   t+='[Bo\'laklar] To\'rt bo\'lakka '+per+'Har kadrda: '+rng+'. (Bo‘lak nomlarini hikoyaga mos ravishda o‘zgartirish mumkin)\\n';
-  if(cast)t+='[등장인물] 하루(20대 성인 연구 조수, 정수리 번 2개), 박사(30대 성인 남성), 시아·모아(20대 성인 인턴), 주판봇(모니터 머리 로봇), 초파리 연구원(작은 초파리), 평가단 X1·X2·X3(작은 심사위원 셋). 모두 성인이고 단정한 옷차림.\n';
-  t+='[표의 열] 컷 번호 | 덩어리 | 목적 | 흐름·동작(화면 기준 방향: 오른쪽으로, 오른쪽 위로 등) | 감정·보충 | 감정 세기(0~10) | 샷(원경·전신·허리 위·가슴 위·얼굴) | 앵글(눈높이·앙각·부감) | 길이(초) | 등장인물 | English panel description(한 줄, 그림 생성용)\n';
-  t+='[규칙]\n1. 컷마다 목적이 달라야 한다. 같은 장면을 줌만 바꿔 되풀이하지 않는다.\n2. 감정이 가장 높은 컷(절정)은 마지막 덩어리의 끝 바로 앞에 두고, 그 앞에 한 번 내려가는 컷을 둔다.\n3. 인물이 움직이는 방향은 화면 기준으로 적고, 한 덩어리 안에서 방향을 뒤집지 않는다(가상선).\n4. 같은 샷이 세 컷 넘게 이어지지 않게 한다. 덩어리 첫 컷은 장소를 보여 주는 원경이나 전신.\n5. 한 컷 평균 3초, 감정이 높은 컷은 길게, 이동 컷은 짧게.\n6. English panel description에는 글자·숫자를 그리라는 말을 넣지 않는다.\n';
+  if(cast)t+='[Personajlar] Haru (20 yoshlardagi katta yoshli tadqiqot yordamchisi, tepasida 2 ta soch tuguni), Doktor (30 yoshlardagi erkak), Sia va Moa (20 yoshlardagi katta yoshli stajyorlar), AbaBot (boshi monitor boʻlgan robot), Meva pashshasi tadqiqotchisi (kichkina meva pashshasi), baholovchilar X1, X2, X3 (uchta kichkina hakam). Hammasi katta yoshli va tartibli kiyingan.\n';
+  t+='[Jadval ustunlari] Kadr raqami | Boʻlim | Maqsad | Oqim va harakat (ekranga nisbatan yoʻnalish: oʻngga, oʻng yuqoriga va h.k.) | Hissiyot va qoʻshimcha | Hissiyot kuchi (0~10) | Plan (uzoq, butun gavda, beldan yuqori, koʻkrakdan yuqori, yuz) | Rakurs (koʻz balandligi, pastdan, yuqoridan) | Davomiyligi (soniya) | Personajlar | English panel description (bir qator, rasm yaratish uchun)\n';
+  t+='[Qoidalar]\n1. Har bir kadrning maqsadi boshqacha boʻlsin. Bir sahnani faqat zumni oʻzgartirib takrorlamang.\n2. Hissiyot eng yuqori kadr (avj nuqta) oxirgi boʻlimning tugashidan sal oldin qoʻyiladi, undan oldin bir marta pasayadigan kadr beriladi.\n3. Personaj harakati yoʻnalishini ekranga nisbatan yozing va bir boʻlim ichida yoʻnalishni teskari qilmang (xayoliy chiziq).\n4. Bir xil plan uchta kadrdan ortiq ketma-ket kelmasin. Boʻlimning birinchi kadri — joyni koʻrsatuvchi uzoq plan yoki butun gavda.\n5. Bir kadr oʻrtacha 3 soniya, hissiyoti yuqori kadr uzunroq, koʻchish kadri qisqaroq.\n6. English panel description ichiga harf yoki raqam chizishni soʻraydigan gap qoʻshmang.\n';
   if(two&&n>8)t+='\\n[So\'rov tartibi] Avval faqat 8 kadrli jadvalni yarat. Men tasdiqlasam, keyin har bir kadrni '+(n/8)+'kadrlarga bo\'lish '+n+'Kadr jadvalini yarating. Bo\'lganda asl kadrning boshi va oxiri orasidagi boshqa lahza yoki reaksiyani oling, bir xil lahzani faqat burchagini o\'zgartirib takrorlamang.\\n';
   else t+='\\nJadval uzun bo\'lsa '+(n>16?'ikki marta 16 kadrdan':'Bir martada')+' Iltimos, bo‘lib yuboring. Kadr raqamlari 1~'+n+'Hech biri yo‘qolmasligi kerak.\\n';
   return t;}
@@ -543,12 +543,12 @@ P.p8_cut=function(h){var W=560,H=230;var pre=null,att=null;
   allIn(h,draw);draw();};
 /* ===================== 퀴즈·지식 색인·꾸러미 ===================== */
 function quiz(q){var ans=+q.getAttribute('data-ans');var fb=q.querySelector('.fb');var OK=q.querySelector('.qok'),NO=q.querySelector('.qno');q.querySelectorAll('.opts button').forEach(function(b,i){b.addEventListener('click',function(){q.querySelectorAll('.opts button').forEach(function(x){x.classList.remove('ok','no');});b.classList.add(i===ans?'ok':'no');fb.innerHTML=i===ans?'⭕ '+OK.innerHTML:'❌ '+NO.innerHTML;});});}
-function kg(){var raw=document.getElementById('kg-raw');var mount=document.getElementById('kg-mount');if(!raw||!mount)return;var K=JSON.parse(raw.textContent);
+function kg(){var raw=document.getElementById('kg-raw');var mount=document.getElementById('kg-mount');if(!raw||!mount)return;var K=JSON.parse(raw.textContent);var LG=(document.documentElement.lang||'ko').slice(0,2);function tx(o){o=o||{};return o[LG]||o.en||o.ko||'';}
   mount.innerHTML='<input class="kg-search" type="search"><div class="kg-list"></div>';var list=mount.querySelector('.kg-list'),inp=mount.querySelector('input');inp.placeholder='tushuncha topish (masalan: kadr, yordamchi chiziq, markaziy o‘q)';inp.setAttribute('aria-label','Bilimlar indeksi bo\'yicha qidiruv');
   var TY={Concept:'tushuncha',Method:'Usul',Analogy:'Metafora',Application:'Qo‘llanilishi',OpenQuestion:'Ochiq savol'};var pre=document.body.getAttribute('data-root')||'';
-  function render(){var qv=inp.value.trim().toLowerCase();list.innerHTML=K.nodes.filter(function(n){return !qv||(n.label.ko+' '+n.label.en+' '+n.definition.ko).toLowerCase().indexOf(qv)>=0;}).map(function(n){
-    var nb=K.edges.filter(function(e){return e.s===n.id||e.o===n.id;}).map(function(e){var o=e.s===n.id?e.o:e.s;var m=K.nodes.filter(function(x){return x.id===o;})[0];return m?m.label.ko:'';}).filter(Boolean);
-    return '<div class="kg-item"><span class="t">'+(TY[n.type]||n.type)+'</span><b>'+n.label.ko+'</b><span class="muted">'+n.label.en+'</span><div>'+n.definition.ko+'</div>'+(nb.length?'<div class="muted" style="font-size:12.5px">Qo\'shni: '+nb.join(', ')+'</div>':'')+'<a href="'+pre+n.page+n.anchor+'">Tushuntirishga o‘tish →</a></div>';}).join('');}
+  function render(){var qv=inp.value.trim().toLowerCase();list.innerHTML=K.nodes.filter(function(n){return !qv||(n.label.ko+' '+n.label.en+' '+tx(n.label)+' '+tx(n.definition)).toLowerCase().indexOf(qv)>=0;}).map(function(n){
+    var nb=K.edges.filter(function(e){return e.s===n.id||e.o===n.id;}).map(function(e){var o=e.s===n.id?e.o:e.s;var m=K.nodes.filter(function(x){return x.id===o;})[0];return m?tx(m.label):'';}).filter(Boolean);
+    return '<div class="kg-item"><span class="t">'+(TY[n.type]||n.type)+'</span><b>'+tx(n.label)+'</b><span class="muted">'+(tx(n.label)===n.label.en?'':n.label.en)+'</span><div>'+tx(n.definition)+'</div>'+(nb.length?'<div class="muted" style="font-size:12.5px">Qo\'shni: '+nb.join(', ')+'</div>':'')+'<a href="'+pre+n.page+n.anchor+'">Tushuntirishga o‘tish →</a></div>';}).join('');}
   inp.addEventListener('input',render);render();var ex=document.getElementById('export-mount');if(!ex)return;
   ex.innerHTML='<div class="exp-btns"><button class="btn" data-x="json">kg.json</button><button class="btn" data-x="ld">JSON-LD</button><button class="btn" data-x="ttl">Turtle (Protégé)</button><button class="btn" data-x="csv">CSV (Neo4j·Gephi)</button><button class="btn" data-x="bib">BibTeX</button><button class="btn" data-x="ris">RIS</button></div>';
   function dl(name,text,type){var b=new Blob([text],{type:type||'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
@@ -565,4 +565,35 @@ function boot(){document.querySelectorAll('[data-panel]').forEach(function(h){va
   document.querySelectorAll('.quiz').forEach(quiz);kg();practice();
   var pr=document.getElementById('prog');if(pr)window.addEventListener('scroll',function(){var d=document.documentElement;pr.style.width=(100*d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight))+'%';},{passive:true});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+
+/* ---------- 외국어판: 그림 안 글자가 상자·옆 글자·그림 밖으로 넘치면 글자 크기만 줄인다 ---------- */
+(function(){
+  var T=0;
+  function bb(e){try{return e.getBBox();}catch(x){return null;}}
+  function shrink(t,k){var b=+t.dataset.fs0||parseFloat(getComputedStyle(t).fontSize)||12;t.dataset.fs0=b;var c=parseFloat(t.style.fontSize)||b;t.style.fontSize=Math.max(b*0.55,c*k).toFixed(2)+'px';}
+  function one(svg){
+    var vb=svg.viewBox&&svg.viewBox.baseVal;if(!vb||!vb.width||!svg.getClientRects().length)return;
+    var ts=[].slice.call(svg.querySelectorAll('text')).filter(function(t){return !t.closest('[transform],defs')&&t.textContent.trim().length>1;});if(!ts.length)return;
+    var rs=[].slice.call(svg.querySelectorAll('rect')).filter(function(r){return !r.closest('[transform],defs');}).map(bb).filter(function(r){return r&&r.width>24&&r.height>12&&r.height<90&&r.width<vb.width*0.8;});
+    ts.forEach(function(t){t.style.fontSize='';
+      var b=bb(t);if(!b||!b.width)return;
+      var L=vb.x+2,R=vb.x+vb.width-2,an=getComputedStyle(t).textAnchor,x=an==='middle'?b.x+b.width/2:an==='end'?b.x+b.width:b.x;
+      var room=an==='middle'?2*Math.min(x-L,R-x):an==='end'?x-L:R-x;if(room>20&&b.width>room)shrink(t,room/b.width);
+      b=bb(t);var cy=b.y+b.height/2;
+      rs.forEach(function(r){if(cy<r.y||cy>r.y+r.height||x<r.x-1||x>r.x+r.width+1)return;if(an!=='middle'&&b.width>r.width*2.2)return;
+        var w=an==='middle'?2*Math.min(x-r.x,r.x+r.width-x)-4:an==='end'?x-r.x-3:r.x+r.width-x-3;
+        if(w>r.width*0.5&&b.width>w){shrink(t,w/b.width);b=bb(t);}});
+    });
+    for(var n=0;n<3;n++){var B=ts.map(bb),hit=false;
+      for(var i=0;i<ts.length;i++)for(var j=i+1;j<ts.length;j++){var p=B[i],q=B[j];if(!p||!q)continue;
+        var oy=Math.min(p.y+p.height,q.y+q.height)-Math.max(p.y,q.y),ox=Math.min(p.x+p.width,q.x+q.width)-Math.max(p.x,q.x);
+        if(oy>Math.min(p.height,q.height)*0.5&&ox>-4&&ox<Math.min(p.width,q.width)*0.9){var k=Math.max(0.7,1-(ox+6)/(p.width+q.width));shrink(ts[i],k);shrink(ts[j],k);B[i]=bb(ts[i]);B[j]=bb(ts[j]);hit=true;}}
+      if(!hit)break;}
+  }
+  function run(){T=0;document.querySelectorAll('svg[viewBox]').forEach(function(s){if(s.querySelector('text'))one(s);});}
+  function ask(){if(!T)T=requestAnimationFrame(run);}
+  ['input','change','click'].forEach(function(e){document.addEventListener(e,ask);});
+  window.addEventListener('load',function(){ask();setTimeout(ask,400);});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ask);
+  if('IntersectionObserver' in window)document.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;}))ask();});document.querySelectorAll('.panel,.scene').forEach(function(p){o.observe(p);});});
 })();

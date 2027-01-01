@@ -376,7 +376,7 @@ var CHECK6=['① 이야기(컷의 목적)','② 카메라(샷·눈높이·여백
 var FAIL6=[0,2,1,1,3,4,1,2];var FAILWHY6=['여러 컷의 목적이 같아 그림도 같습니다.','카메라가 가상선을 넘어 방향이 뒤집혔습니다.','먼 사람의 크기를 거리만큼 줄이지 않았습니다.','눈높이 선이 사람마다 다른 곳을 지나 한 사람이 떠 있습니다.','몸의 중심축이 곧아 무게가 보이지 않습니다.','고정값이 컷마다 달라 다른 사람처럼 보입니다.','바라보는 쪽에 여백이 없어 시선이 막혔습니다.','컷마다 빛의 방향이 바뀌었습니다.'];
 P.p6_check=function(h){var c=ctl(h),sel=c.querySelector('select');h.innerHTML='';var list=document.createElement('div');list.style.cssText='display:flex;flex-direction:column;gap:6px';h.appendChild(list);var done=0;
   function build(){list.innerHTML='';done=0;CHECK6.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.className='btn';b.style.textAlign='left';b.textContent=t;b.addEventListener('click',function(){press(i,b);});list.appendChild(b);});out(h).innerHTML='점검표를 <b>위에서부터</b> 눌러 보세요.';}
-  function press(i,b){var f=+sel.value,at=FAIL6[f];if(i!==done){out(h).innerHTML='순서대로! 먼저 <b>'+CHECK6[done]+'</b>을 보세요. 이야기에서 고정값 순서입니다.';return;}
+  function press(i,b){var f=+sel.value,at=FAIL6[f];if(done>=99)return;if(i!==done){out(h).innerHTML='순서대로! 먼저 <b>'+CHECK6[done]+'</b>을 보세요. 이야기에서 고정값 순서입니다.';return;}
     if(i<at){b.style.borderColor=C.green;b.style.background='#ecf7ef';b.textContent=CHECK6[i]+' — 통과';done++;out(h).innerHTML=CHECK6[i]+' 통과. 다음 항목으로.';}
     else{b.style.borderColor=C.red;b.style.background='#fdeceb';b.textContent=CHECK6[i]+' — 여기서 걸림';done=99;out(h).innerHTML='<b>'+CHECK6[i]+'</b>에서 처음 걸렸습니다: '+FAILWHY6[f]+' 아래 실패 카드 f'+(f+1)+'에서 고치는 조각을 보세요.';}}
   sel.addEventListener('change',build);build();};
